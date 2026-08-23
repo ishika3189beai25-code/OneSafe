@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Safety Alerts — OneSafe</title>
+<meta name="description" content="Live public safety alerts and incident analytics." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading OneSafe...</p>
+    </div>
+  </div>
+
+
+<div class="utility-strip">
+  <div class="container">
+    <span><i class="fa-solid fa-tower-broadcast"></i>&nbsp; 3 active alerts in your area</span>
+    <a href="sos.html">Go to SOS →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe</a>
+    <nav class="nav-links" id="navLinks">
+
+  <a href="index.html">
+    Home
+  </a>
+
+  <a href="sos.html">
+    SOS
+  </a>
+
+  <a href="report-incident.html">
+    Report Incident
+  </a>
+
+  <a href="alerts.html">
+    Safety Alerts
+  </a>
+
+  <a href="resources.html">
+    Resources
+  </a>
+
+  <a href="about.html">
+    About &amp; Contact
+  </a>
+
+  <!-- Emergency -->
+  <a href="sos.html" class="nav-cta">
+    <i class="fa-solid fa-phone-volume"></i>
+    Emergency
+  </a>
+
+  <!-- Theme Toggle -->
+  <label class="theme-toggle" title="Toggle Dark Mode">
+
+    <input type="checkbox">
+
+    <span class="theme-slider">
+
+      <i class="fa-solid fa-sun sun-icon"></i>
+
+      <i class="fa-solid fa-moon moon-icon"></i>
+
+    </span>
+
+  </label>
+
+  <!-- Logout -->
+  <a href="signup.html" class="logout-btn">
+
+    <i class="fa-solid fa-right-from-bracket"></i>
+
+    Logout
+
+  </a>
+
+</nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow" style="color: var(--info-blue);">Safety Alerts</div>
+    <h1>Know what's happening around you</h1>
+    <p>Weather warnings, road closures, and verified public safety notices, updated in real time.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid-2" style="align-items:start;">
+
+    <div class="card">
+      <h3>Active alerts</h3>
+      <ul style="display:flex; flex-direction:column;">
+        <li class="alert-row">
+          <div class="alert-time">10:42 AM</div>
+          <div class="alert-body">
+            <h4>Flash flood warning <span class="badge badge-critical">Critical</span></h4>
+            <p>Heavy rainfall expected in low-lying sectors over the next 4 hours. Avoid underpasses.</p>
+          </div>
+        </li>
+        <li class="alert-row">
+          <div class="alert-time">09:15 AM</div>
+          <div class="alert-body">
+            <h4>Road closure — Sector 17 flyover <span class="badge badge-warning">Warning</span></h4>
+            <p>Closed for repair work until 6 PM today. Use the Sector 22 diversion.</p>
+          </div>
+        </li>
+        <li class="alert-row">
+          <div class="alert-time">07:30 AM</div>
+          <div class="alert-body">
+            <h4>Air quality advisory <span class="badge badge-warning">Warning</span></h4>
+            <p>AQI in the "poor" range this morning. Sensitive groups should limit outdoor activity.</p>
+          </div>
+        </li>
+        <li class="alert-row">
+          <div class="alert-time">Yesterday</div>
+          <div class="alert-body">
+            <h4>Water supply disruption resolved <span class="badge badge-safe">Resolved</span></h4>
+            <p>Sector 40 water supply has been fully restored as of last evening.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>7-day incident trend</h3>
+      <div style="height: 220px;">
+        <canvas id="incidentTrendChart"></canvas>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" style="background: var(--paper-raised); border-top: 1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Analytics</div>
+      <h2>Reports by category this month</h2>
+    </div>
+    <div class="card">
+      <div style="height: 280px;">
+        <canvas id="categoryChart"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom: var(--sp-3);"><span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe</div>
+        <p>A centralised emergency and public safety platform connecting citizens to help, information, and each other.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <a href="sos.html">SOS Assistance</a>
+        <a href="report-incident.html">Report Incident</a>
+        <a href="alerts.html">Safety Alerts</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+        <a href="about.html#tech">Tech Stack</a>
+      </div>
+      <div>
+        <h4>Emergency</h4>
+        <p class="mono">Police — 100</p>
+        <p class="mono">Ambulance — 102</p>
+        <p class="mono">Fire — 101</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> OneSafe. Academic project for FEE.</span>
+      <span>Your Safety, Anytime, Anywhere.</span>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>

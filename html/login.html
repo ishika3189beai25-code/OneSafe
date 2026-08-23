@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login | OneSafe</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- OneSafe CSS -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+
+<body class="auth-page">
+
+
+  <!-- ================= LOADING SCREEN ================= -->
+
+  <div class="loading-screen" aria-hidden="true">
+
+    <div class="loading-content">
+
+      <div class="loading-spinner"></div>
+
+      <p class="loading-text">
+        Loading OneSafe...
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- ================= LOGIN CONTAINER ================= -->
+
+  <main class="auth-wrapper">
+
+
+    <!-- LEFT INFORMATION SECTION -->
+
+    <section class="auth-info">
+
+      <div class="auth-logo">
+        OneSafe
+      </div>
+
+      <h1>
+        Your safety, one place.
+      </h1>
+
+      <p>
+        Access your OneSafe account to quickly reach
+        safety resources and emergency assistance.
+      </p>
+
+      <ul class="auth-features">
+
+        <li>
+          ✓ Quick access to safety resources
+        </li>
+
+        <li>
+          ✓ Simple and clean interface
+        </li>
+
+        <li>
+          ✓ Designed for emergency situations
+        </li>
+
+      </ul>
+
+    </section>
+
+
+    <!-- RIGHT LOGIN SECTION -->
+
+    <section class="auth-form-panel">
+
+      <h2>
+        Welcome Back
+      </h2>
+
+      <p class="auth-subtitle">
+        Login to your OneSafe account
+      </p>
+
+
+      <!-- ================= LOGIN FORM ================= -->
+
+      <!--
+        All fields are required.
+        After successful browser validation,
+        the user will be redirected to index.html.
+      -->
+
+      <form
+        class="auth-form"
+        action="index.html"
+        method="get"
+      >
+
+
+        <!-- EMAIL -->
+
+        <label>
+
+          Email Address
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          >
+
+        </label>
+
+
+        <!-- PASSWORD -->
+
+        <label>
+
+          Password
+
+          <input
+            type="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          >
+
+        </label>
+
+
+        <!-- LOGIN BUTTON -->
+
+        <button
+          class="auth-submit"
+          type="submit"
+        >
+
+          Login
+
+        </button>
+
+      </form>
+
+
+      <!-- ================= SIGNUP LINK ================= -->
+
+      <p class="auth-switch">
+
+        Don't have an account?
+
+        <a href="signup.html">
+          Create an account
+        </a>
+
+      </p>
+
+    </section>
+
+  </main>
+
+
+</body>
+
+</html>

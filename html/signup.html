@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sign Up | OneSafe</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- OneSafe CSS -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body class="auth-page">
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading OneSafe...</p>
+    </div>
+  </div>
+
+
+  <!-- Signup Container -->
+  <main class="auth-wrapper">
+
+    <!-- Left Section -->
+    <section class="auth-info">
+
+      <div class="auth-logo">
+        OneSafe
+      </div>
+
+      <h1>
+        Stay connected to safety.
+      </h1>
+
+      <p>
+        Create your OneSafe account and keep important
+        safety resources within easy reach.
+      </p>
+
+      <ul class="auth-features">
+        <li>✓ Easy account creation</li>
+        <li>✓ Clean emergency-focused design</li>
+        <li>✓ Quick access to the platform</li>
+      </ul>
+
+    </section>
+
+
+    <!-- Right Section -->
+    <section class="auth-form-panel">
+
+      <h2>
+        Create Account
+      </h2>
+
+      <p class="auth-subtitle">
+        Join OneSafe today
+      </p>
+
+
+      <!-- Signup Form -->
+      <!-- After all required fields are correctly filled,
+           the user will be redirected to index.html -->
+
+      <form class="auth-form"
+            action="index.html"
+            method="get">
+
+        <!-- Full Name -->
+        <label>
+          Full Name
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Enter your full name"
+            required
+          >
+        </label>
+
+
+        <!-- Email -->
+        <label>
+          Email Address
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          >
+        </label>
+
+
+        <!-- Password -->
+        <label>
+          Password
+
+          <input
+            type="password"
+            name="password"
+            placeholder="Create a password"
+            required
+          >
+        </label>
+
+
+        <!-- Confirm Password -->
+        <label>
+          Confirm Password
+
+          <input
+            type="password"
+            name="confirm_password"
+            placeholder="Confirm your password"
+            required
+          >
+        </label>
+
+
+        <!-- Signup Button -->
+        <button
+          class="auth-submit"
+          type="submit">
+          Sign Up
+        </button>
+
+      </form>
+
+
+      <!-- Login Link -->
+      <p class="auth-switch">
+        Already have an account?
+
+        <a href="login.html">
+          Login here
+        </a>
+      </p>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

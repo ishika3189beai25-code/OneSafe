@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SOS Assistance — OneSafe</title>
+<meta name="description" content="Quick access to SOS assistance and verified emergency contact numbers." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading OneSafe...</p>
+    </div>
+  </div>
+
+
+<div class="utility-strip">
+  <div class="container">
+    <span><i class="fa-solid fa-tower-broadcast"></i>&nbsp; If this is a real emergency, call 112 (India's unified emergency number) directly</span>
+    <a href="index.html">Back to Home →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe
+    </a>
+    <nav class="nav-links" id="navLinks">
+
+  <a href="index.html">
+    Home
+  </a>
+
+  <a href="sos.html">
+    SOS
+  </a>
+
+  <a href="report-incident.html">
+    Report Incident
+  </a>
+
+  <a href="alerts.html">
+    Safety Alerts
+  </a>
+
+  <a href="resources.html">
+    Resources
+  </a>
+
+  <a href="about.html">
+    About &amp; Contact
+  </a>
+
+  <!-- Emergency -->
+  <a href="sos.html" class="nav-cta">
+    <i class="fa-solid fa-phone-volume"></i>
+    Emergency
+  </a>
+
+  <!-- Theme Toggle -->
+  <label class="theme-toggle" title="Toggle Dark Mode">
+
+    <input type="checkbox">
+
+    <span class="theme-slider">
+
+      <i class="fa-solid fa-sun sun-icon"></i>
+
+      <i class="fa-solid fa-moon moon-icon"></i>
+
+    </span>
+
+  </label>
+
+  <!-- Logout -->
+  <a href="signup.html" class="logout-btn">
+
+    <i class="fa-solid fa-right-from-bracket"></i>
+
+    Logout
+
+  </a>
+
+</nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow" style="color: var(--alert-red);">SOS Assistance</div>
+    <h1>Help is one tap away</h1>
+    <p>Use the SOS button for an active emergency, or dial one of the verified numbers below directly.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid-2" style="align-items:start;">
+
+    <div>
+      <div class="sos-pulse-wrap" style="margin: 0 0 var(--sp-6);">
+        <span class="sos-ring"></span>
+        <span class="sos-ring"></span>
+        <span class="sos-ring"></span>
+        <button class="sos-button" data-sos-trigger type="button">
+          SOS
+          <span class="sub">TAP FOR HELP</span>
+        </button>
+      </div>
+      <div class="card">
+        <h3><i class="fa-solid fa-location-crosshairs" style="color: var(--info-blue);"></i> What happens when you tap SOS</h3>
+        <ul style="display:flex; flex-direction:column; gap: var(--sp-3); margin-top: var(--sp-3);">
+          <li><strong>1. Location capture —</strong> your live coordinates are attached to the alert.</li>
+          <li><strong>2. Nearest responder —</strong> the closest available service is notified first.</li>
+          <li><strong>3. Live status —</strong> you can track acknowledgement and dispatch in Alerts.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Verified Emergency Numbers</h3>
+      <p class="hint">Tap to call directly on a mobile device.</p>
+      <ul data-contact-list style="display:flex; flex-direction:column;"></ul>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" style="background: var(--paper-raised); border-top: 1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Stay calm, act fast</div>
+      <h2>While you wait for help</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card">
+        <h4><i class="fa-solid fa-map-pin" style="color: var(--alert-red);"></i> Share your exact location</h4>
+        <p>A landmark, street name, or building number saves responders critical minutes.</p>
+      </div>
+      <div class="card">
+        <h4><i class="fa-solid fa-comment-medical" style="color: var(--safe-green);"></i> Keep the line open</h4>
+        <p>Stay reachable — operators may call back to confirm details or give instructions.</p>
+      </div>
+      <div class="card">
+        <h4><i class="fa-solid fa-people-group" style="color: var(--info-blue);"></i> Alert people nearby</h4>
+        <p>A calm, clear call for help from bystanders can matter as much as the call itself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOS Modal -->
+<div class="sos-modal" data-sos-modal aria-hidden="true" style="position:fixed; inset:0; background:rgba(15,27,45,0.6); display:none; align-items:center; justify-content:center; z-index:100;">
+  <div class="card" style="max-width:380px; width:90%;">
+    <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--alert-red);"></i> Confirm Emergency</h3>
+    <p>In a live deployment this alerts the nearest responder network and shares your location. This build is a demo interface for the FEE project.</p>
+    <button class="btn btn-outline btn-block" data-sos-close type="button">Close</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom: var(--sp-3);"><span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe</div>
+        <p>A centralised emergency and public safety platform connecting citizens to help, information, and each other.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <a href="sos.html">SOS Assistance</a>
+        <a href="report-incident.html">Report Incident</a>
+        <a href="alerts.html">Safety Alerts</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+        <a href="about.html#tech">Tech Stack</a>
+      </div>
+      <div>
+        <h4>Emergency</h4>
+        <p class="mono">Police — 100</p>
+        <p class="mono">Ambulance — 102</p>
+        <p class="mono">Fire — 101</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> OneSafe. Academic project for FEE.</span>
+      <span>Your Safety, Anytime, Anywhere.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

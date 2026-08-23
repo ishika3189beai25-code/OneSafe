@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Emergency Resources — OneSafe</title>
+<meta name="description" content="Find hospitals, police stations, fire brigades, and shelters near you on an interactive map." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading OneSafe...</p>
+    </div>
+  </div>
+
+
+<div class="utility-strip">
+  <div class="container">
+    <span><i class="fa-solid fa-tower-broadcast"></i>&nbsp; Map shows demo locations for the FEE project prototype</span>
+    <a href="sos.html">Go to SOS →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe</a>
+    <nav class="nav-links" id="navLinks">
+
+  <a href="index.html">
+    Home
+  </a>
+
+  <a href="sos.html">
+    SOS
+  </a>
+
+  <a href="report-incident.html">
+    Report Incident
+  </a>
+
+  <a href="alerts.html">
+    Safety Alerts
+  </a>
+
+  <a href="resources.html">
+    Resources
+  </a>
+
+  <a href="about.html">
+    About &amp; Contact
+  </a>
+
+  <!-- Emergency -->
+  <a href="sos.html" class="nav-cta">
+    <i class="fa-solid fa-phone-volume"></i>
+    Emergency
+  </a>
+
+  <!-- Theme Toggle -->
+  <label class="theme-toggle" title="Toggle Dark Mode">
+
+    <input type="checkbox">
+
+    <span class="theme-slider">
+
+      <i class="fa-solid fa-sun sun-icon"></i>
+
+      <i class="fa-solid fa-moon moon-icon"></i>
+
+    </span>
+
+  </label>
+
+  <!-- Logout -->
+  <a href="signup.html" class="logout-btn">
+
+    <i class="fa-solid fa-right-from-bracket"></i>
+
+    Logout
+
+  </a>
+
+</nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow" style="color: var(--safe-green);">Emergency Resources</div>
+    <h1>Find help near you</h1>
+    <p>Hospitals, police stations, fire brigades, blood banks, and shelters — mapped and ready to reach.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="map-frame" id="resourceMap"></div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--paper-raised); border-top: 1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Directory</div>
+      <h2>Nearby facilities</h2>
+    </div>
+    <div class="card" style="overflow-x:auto;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Facility</th>
+            <th>Type</th>
+            <th>Distance</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>City General Hospital</td>
+            <td>Hospital</td>
+            <td class="mono">1.8 km</td>
+            <td><span class="badge badge-safe">Open</span></td>
+          </tr>
+          <tr>
+            <td>Central Police Station</td>
+            <td>Police</td>
+            <td class="mono">2.4 km</td>
+            <td><span class="badge badge-safe">Open</span></td>
+          </tr>
+          <tr>
+            <td>Fire Station Sector 17</td>
+            <td>Fire Brigade</td>
+            <td class="mono">2.6 km</td>
+            <td><span class="badge badge-safe">Open</span></td>
+          </tr>
+          <tr>
+            <td>Community Shelter Point</td>
+            <td>Relief Shelter</td>
+            <td class="mono">3.1 km</td>
+            <td><span class="badge badge-info">Standby</span></td>
+          </tr>
+          <tr>
+            <td>Blood Bank Sector 32</td>
+            <td>Blood Bank</td>
+            <td class="mono">4.0 km</td>
+            <td><span class="badge badge-warning">Low stock</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom: var(--sp-3);"><span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe</div>
+        <p>A centralised emergency and public safety platform connecting citizens to help, information, and each other.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <a href="sos.html">SOS Assistance</a>
+        <a href="report-incident.html">Report Incident</a>
+        <a href="alerts.html">Safety Alerts</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+        <a href="about.html#tech">Tech Stack</a>
+      </div>
+      <div>
+        <h4>Emergency</h4>
+        <p class="mono">Police — 100</p>
+        <p class="mono">Ambulance — 102</p>
+        <p class="mono">Fire — 101</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> OneSafe. Academic project for FEE.</span>
+      <span>Your Safety, Anytime, Anywhere.</span>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
