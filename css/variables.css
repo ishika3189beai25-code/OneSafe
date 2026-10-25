@@ -1,0 +1,66 @@
+/* ==========================================================================
+   OneSafe :: Design Tokens
+   Command-center palette: navy authority + signal colors for alert states.
+   ========================================================================== */
+
+:root {
+  /* ---- Color: Core ---- */
+  --ink-navy:        #0F1B2D;   /* header, footer, dark surfaces */
+  --ink-navy-soft:   #16273F;   /* secondary dark surface */
+  --paper:           #F5F7FA;   /* page background */
+  --paper-raised:    #FFFFFF;   /* cards */
+  --line:            #E1E6EC;   /* hairline borders */
+  --charcoal:        #1A2233;   /* primary text */
+  --slate:           #55606F;   /* secondary text */
+  --slate-soft:      #8891A0;   /* tertiary text / placeholders */
+
+  /* ---- Color: Signal (meaning-bearing, not decorative) ---- */
+  --alert-red:       #E23E3E;   /* SOS / critical / active emergency */
+  --alert-red-dark:  #B92E2E;
+  --alert-red-tint:  #FDEBEB;
+  --signal-amber:    #F2A93B;   /* warnings / pending alerts */
+  --signal-amber-tint:#FDF3E2;
+  --safe-green:      #2FA66A;   /* resolved / verified / safe */
+  --safe-green-tint: #E7F6EE;
+  --info-blue:       #2E6FE2;   /* informational */
+  --info-blue-tint:  #E9F0FD;
+
+  /* ---- Typography ---- */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body:    'Inter', 'Segoe UI', sans-serif;
+  --font-mono:    'IBM Plex Mono', 'Courier New', monospace;
+
+  --fs-xs:   0.75rem;
+  --fs-sm:   0.875rem;
+  --fs-base: 1rem;
+  --fs-md:   1.125rem;
+  --fs-lg:   1.375rem;
+  --fs-xl:   1.75rem;
+  --fs-2xl:  2.5rem;
+  --fs-3xl:  3.5rem;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4.5rem;
+  --sp-9: 6rem;
+
+  /* ---- Radius / shadow ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 27, 45, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 27, 45, 0.08);
+  --shadow-lg: 0 20px 48px rgba(15, 27, 45, 0.14);
+
+  /* ---- Layout ---- */
+  --max-width: 1180px;
+  --header-height: 76px;
+}

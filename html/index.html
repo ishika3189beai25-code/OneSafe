@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OneSafe — Smart Emergency &amp; Public Safety Platform</title>
+<meta name="description" content="OneSafe helps citizens get SOS assistance, report incidents, receive safety alerts, and find nearby emergency resources — all from one platform." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<meta name="theme-color" content="#0F1B2D">
+</head>
+<body>
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading OneSafe...</p>
+    </div>
+  </div>
+
+
+<div class="utility-strip">
+  <div class="container">
+    <span><i class="fa-solid fa-tower-broadcast"></i>&nbsp; Emergency dispatch demo build — FEE Project</span>
+    <a href="sos.html">View emergency numbers →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span>
+      OneSafe
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="sos.html">SOS</a>
+      <a href="report-incident.html">Report Incident</a>
+      <a href="alerts.html">Safety Alerts</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About &amp; Contact</a>
+      <a href="login.html">Login</a>
+      <a href="sos.html" class="nav-cta"><i class="fa-solid fa-phone-volume"></i> Emergency</a>
+    </nav>
+
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="section" style="padding-top: var(--sp-9); padding-bottom: var(--sp-9);">
+  <div class="container grid grid-2" style="align-items: center; gap: var(--sp-8);">
+    <div>
+      <div class="eyebrow">Live emergency network</div>
+      <h1>One platform.<br>One click.<br>OneSafe.</h1>
+      <p style="font-size: var(--fs-md); max-width: 480px;">
+        Report incidents, reach emergency services, and stay ahead of danger with
+        real-time safety alerts — built for citizens, tuned for the moments that matter most.
+      </p>
+      <div style="display:flex; gap: var(--sp-3); flex-wrap: wrap;">
+        <a href="report-incident.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-triangle-exclamation"></i> Report an Incident
+        </a>
+        <a href="resources.html" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-map-location-dot"></i> Find Nearby Help
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <div class="sos-pulse-wrap">
+        <span class="sos-ring"></span>
+        <span class="sos-ring"></span>
+        <span class="sos-ring"></span>
+        <button class="sos-button" data-sos-trigger type="button">
+          SOS
+          <span class="sub">TAP FOR HELP</span>
+        </button>
+      </div>
+      <p style="text-align:center; font-size: var(--fs-xs); color: var(--slate-soft); margin-top: var(--sp-4);">
+        Connects you to the nearest responder network in a real deployment
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<div class="stat-strip">
+  <div class="container" style="display:grid; grid-template-columns: repeat(4, 1fr); padding: 0;">
+    <div class="stat">
+      <div class="stat-value mono">02:47</div>
+      <div class="stat-label">Avg. response window</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value mono">6</div>
+      <div class="stat-label">Emergency service lines</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value mono">24/7</div>
+      <div class="stat-label">Alert monitoring</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value mono">100%</div>
+      <div class="stat-label">Reports stay on your device</div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">What OneSafe does</div>
+      <h2>Everything a citizen needs during an emergency</h2>
+      <p>Four core tools, one consistent interface — designed to be usable under stress, not just in a demo.</p>
+    </div>
+
+    <div class="grid grid-4">
+      <div class="card service-card tone-red">
+        <div class="icon-badge"><i class="fa-solid fa-satellite-dish"></i></div>
+        <h3>SOS Assistance</h3>
+        <p>One tap connects you to the nearest emergency line and shares your live location.</p>
+        <a class="card-link" href="sos.html">Open SOS <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card service-card tone-amber">
+        <div class="icon-badge"><i class="fa-solid fa-file-circle-exclamation"></i></div>
+        <h3>Incident Reporting</h3>
+        <p>Log accidents, fires, or hazards with location and severity so responders can prioritise.</p>
+        <a class="card-link" href="report-incident.html">Report now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card service-card tone-blue">
+        <div class="icon-badge"><i class="fa-solid fa-bell"></i></div>
+        <h3>Safety Alerts</h3>
+        <p>Live updates on weather warnings, road closures, and public safety notices near you.</p>
+        <a class="card-link" href="alerts.html">View alerts <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="card service-card tone-green">
+        <div class="icon-badge"><i class="fa-solid fa-map-pin"></i></div>
+        <h3>Nearby Resources</h3>
+        <p>Locate the closest hospital, police station, fire brigade, or shelter on an interactive map.</p>
+        <a class="card-link" href="resources.html">Open map <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section" style="background: var(--paper-raised); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+  <div class="container grid grid-3">
+    <div>
+      <h3 class="mono" style="color: var(--alert-red);">01</h3>
+      <h3>Spot it</h3>
+      <p>See an emergency, hazard, or unsafe situation unfolding around you.</p>
+    </div>
+    <div>
+      <h3 class="mono" style="color: var(--signal-amber);">02</h3>
+      <h3>Report or alert</h3>
+      <p>Send an SOS or file a quick incident report — location and time are captured automatically.</p>
+    </div>
+    <div>
+      <h3 class="mono" style="color: var(--safe-green);">03</h3>
+      <h3>Stay informed</h3>
+      <p>Track the response and receive follow-up safety alerts until the situation is resolved.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section">
+  <div class="container" style="background: var(--ink-navy); border-radius: var(--radius-lg); padding: var(--sp-8); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap: var(--sp-5);">
+    <div style="max-width: 480px;">
+      <h2 style="color:#fff;">Stay alert. Stay connected. Stay safe.</h2>
+      <p style="color:#B7C0D1;">OneSafe is built to grow — multilingual support, AI-assisted triage, and direct integration with official emergency services are next.</p>
+    </div>
+    <a href="about.html" class="btn btn-ghost-light btn-lg">Learn about the project</a>
+  </div>
+</section>
+
+<!-- SOS Modal -->
+<div class="sos-modal" data-sos-modal aria-hidden="true" style="position:fixed; inset:0; background:rgba(15,27,45,0.6); display:none; align-items:center; justify-content:center; z-index:100;">
+  <div class="card" style="max-width:380px; width:90%;">
+    <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--alert-red);"></i> Confirm Emergency</h3>
+    <p>This will (in a live deployment) alert the nearest responder and share your location. This is a demo interface for the FEE project.</p>
+    <div style="display:flex; gap: var(--sp-3);">
+      <a href="sos.html" class="btn btn-primary btn-block">Go to SOS page</a>
+      <button class="btn btn-outline btn-block" data-sos-close type="button">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom: var(--sp-3);">
+          <span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe
+        </div>
+        <p>A centralised emergency and public safety platform connecting citizens to help, information, and each other.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <a href="sos.html">SOS Assistance</a>
+        <a href="report-incident.html">Report Incident</a>
+        <a href="alerts.html">Safety Alerts</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+        <a href="about.html#tech">Tech Stack</a>
+      </div>
+      <div>
+        <h4>Emergency</h4>
+        <p class="mono">Police — 100</p>
+        <p class="mono">Ambulance — 102</p>
+        <p class="mono">Fire — 101</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> OneSafe. Academic project for FEE.</span>
+      <span>Your Safety, Anytime, Anywhere.</span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>

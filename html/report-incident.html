@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Report an Incident — OneSafe</title>
+<meta name="description" content="Report accidents, hazards, or public safety incidents in your area." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+<meta name="theme-color" content="#0F1B2D">
+</head>
+<body>
+  <div class="loading-screen" aria-hidden="true">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading OneSafe...</p>
+    </div>
+  </div>
+
+
+<div class="utility-strip">
+  <div class="container">
+    <span><i class="fa-solid fa-tower-broadcast"></i>&nbsp; For an active, life-threatening emergency, use SOS instead</span>
+    <a href="sos.html">Go to SOS →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="sos.html">SOS</a>
+      <a href="report-incident.html" aria-current="page">Report Incident</a>
+      <a href="alerts.html">Safety Alerts</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About &amp; Contact</a>
+      <a href="login.html">Login</a>
+      <a href="sos.html" class="nav-cta"><i class="fa-solid fa-phone-volume"></i> Emergency</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow" style="color: var(--signal-amber);">Incident Reporting</div>
+    <h1>Report an incident</h1>
+    <p>Give responders what they need: what happened, where, and how urgent it is. It takes under a minute.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid-2" style="align-items:start;">
+
+    <div class="card">
+      <h3>Incident details</h3>
+      <div class="form-status" data-form-status></div>
+      <form class="form-grid" data-incident-form novalidate>
+
+        <div class="field">
+          <label for="incidentType">Type of incident</label>
+          <select id="incidentType" name="incidentType" required>
+            <option value="" disabled selected>Select a category</option>
+            <option>Fire</option>
+            <option>Medical Emergency</option>
+            <option>Road Accident</option>
+            <option>Crime / Theft</option>
+            <option>Flood / Natural Disaster</option>
+            <option>Other Hazard</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Severity</label>
+          <div class="severity-toggle">
+            <input type="radio" id="sev-low" name="severity" value="low">
+            <label for="sev-low">Low</label>
+            <input type="radio" id="sev-mod" name="severity" value="moderate" checked>
+            <label for="sev-mod">Moderate</label>
+            <input type="radio" id="sev-crit" name="severity" value="critical">
+            <label for="sev-crit">Critical</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="location">Location</label>
+          <input type="text" id="location" name="location" placeholder="Street, landmark, or area" required>
+          <span class="hint">Be as specific as possible — this is what responders will search for.</span>
+        </div>
+
+        <div class="field">
+          <label for="description">What's happening</label>
+          <textarea id="description" name="description" placeholder="Briefly describe the incident..." required></textarea>
+        </div>
+
+        <div class="field">
+          <label for="contact">Your contact number (optional)</label>
+          <input type="tel" id="contact" name="contact" placeholder="For responders to reach you back">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">
+          <i class="fa-solid fa-paper-plane"></i> Submit Report
+        </button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Your reports</h3>
+      <p class="hint">Saved to your account in this browser for the demo build — a live version would sync to a shared authority dashboard.</p>
+      <ul data-report-list style="display:flex; flex-direction:column;"></ul>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom: var(--sp-3);"><span class="brand-mark"><i class="fa-solid fa-shield-heart"></i></span> OneSafe</div>
+        <p>A centralised emergency and public safety platform connecting citizens to help, information, and each other.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <a href="sos.html">SOS Assistance</a>
+        <a href="report-incident.html">Report Incident</a>
+        <a href="alerts.html">Safety Alerts</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+        <a href="about.html#tech">Tech Stack</a>
+      </div>
+      <div>
+        <h4>Emergency</h4>
+        <p class="mono">Police — 100</p>
+        <p class="mono">Ambulance — 102</p>
+        <p class="mono">Fire — 101</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year></span> OneSafe. Academic project for FEE.</span>
+      <span>Your Safety, Anytime, Anywhere.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>
