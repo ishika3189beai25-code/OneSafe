@@ -1,94 +1,54 @@
-# 🛡️ OneSafe — Smart Emergency & Public Safety Platform
+# OneSafe (React edition)
 
-**OneSafe** is a responsive web-based public safety platform designed to make essential safety information and emergency resources more accessible. It brings together emergency assistance, incident reporting, safety alerts, and useful resources in one place.
+Crime reporting and public safety platform: SOS, incident reporting, live alerts, nearby resources.
+Converted from the original HTML/CSS/JS build to **React 18 + Vite**.
 
-## 🌟 Overview
+## Run it
 
-OneSafe aims to provide users with a centralized interface for accessing public safety features. The project focuses on a clean user experience, responsive layouts, and intuitive navigation.
-
-## ✨ Features
-
-* 🏠 **Home Page** — A central interface for navigating the platform.
-* 🚨 **Emergency SOS** — An interface for emergency assistance.
-* 📝 **Incident Reporting** — A page for reporting safety-related incidents.
-* 🔔 **Safety Alerts** — A dedicated section for safety alerts and updates.
-* 📚 **Safety Resources** — A place to access useful safety information.
-* 🔐 **Login & Signup Interfaces** — Front-end authentication pages.
-* 📱 **Responsive Design** — CSS styling designed to support different screen sizes.
-* 🎨 **Reusable Styling** — Organized stylesheets for variables, components, layouts, and responsiveness.
-
-## 🛠️ Technologies Used
-
-* **HTML5** — Page structure and content.
-* **CSS3** — Styling, layouts, and responsive design.
-* **JavaScript** — Client-side interactions, where implemented.
-
-## 📂 Project Structure
-
-```text
-OneSafe/
-├── css/
-│   ├── base.css
-│   ├── components.css
-│   ├── responsive.css
-│   └── variables.css
-├── html/
-│   ├── index.html
-│   ├── about.html
-│   ├── alerts.html
-│   ├── login.html
-│   ├── report-incident.html
-│   ├── resources.html
-│   ├── signup.html
-│   └── sos.html
-├── icons/
-│   ├── favicon.svg
-│   └── oneSafe.jpg
-├── js/
-│   └── main.js
-└── README.md
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # production build in /dist
 ```
 
-## 🚀 Getting Started
+Needs Node 18+. Uses hash routing (`/#/sos`), so the built site works on any static host.
 
-### Prerequisites
+## What changed from the original
 
-You only need a modern web browser to explore the front-end project.
+| Original | Now |
+| --- | --- |
+| 7 HTML pages + one `main.js` | 8 routed React pages, components, Context API state |
+| Hand-rolled modals / toasts / nav | `Modal`, `Toasts`, `Navbar` components |
+| Chart.js | Custom SVG charts that animate themselves |
+| Leaflet via CDN script | Leaflet used inside a React component |
+| localStorage keys | **Same keys**, so accounts made in the old version still log in |
 
-### Run Locally
+## New features
 
-1. Clone the repository:
+1. **Hold-to-send SOS** with a progress ring (prevents accidental alerts), a live dispatch sequence, and a running clock
+2. **Trusted contacts**: add up to 5, share your location via WhatsApp or SMS from the SOS sequence
+3. **Live theme picker**: 5 accent themes + light/dark mode, saved between visits
+4. **Report upgrades**: anonymous mode, photo evidence, icon category picker, and a **status tracker** per report
+5. **Live alerts feed** with filters and an animated **area safety score** gauge
+6. **Smart resources map**: filter by type, distance sorted from your location, "Nearest" badge, directions links
+7. **Command palette**: `Ctrl/⌘ + K` to jump to any page, switch theme, or call 112
 
-   ```bash
-   git clone https://github.com/ishika3189beai25-code/OneSafe.git
-   ```
+## Animation notes
 
-2. Open the project folder in your preferred code editor.
+- Spring physics everywhere (Framer Motion), not linear tweens
+- Page transitions, shared-layout pills (nav, chips, severity, themes), staggered reveals
+- SVG charts draw on scroll; counters count up; map pins drop in
+- `prefers-reduced-motion` is respected automatically
 
-3. Open `html/index.html` in your browser.
+## Structure
 
-   For the best development experience, you can also use the Live Server extension in VS Code.
+```
+src/
+  store.jsx            theme, toasts, auth, reports + contacts (Context API)
+  App.jsx              routes, intro, page transitions
+  styles.css           design tokens + all styles
+  components/          Navbar, HoldSOS, CommandPalette, charts, ui primitives...
+  pages/               Home, SOS, Report, Alerts, Resources, About, Auth
+```
 
-## 🔒 Important Notes
-
-OneSafe is a front-end project. Features that require a server, database, real authentication, live emergency alerts, or actual emergency-service integration need appropriate backend services and integrations.
-
-**The presence of an SOS interface does not guarantee that emergency services are contacted.** Do not rely on this project as a substitute for official emergency services.
-
-## 🔮 Future Improvements
-
-* Backend integration for secure authentication.
-* Database integration for incident reports.
-* Verified, real-time safety alerts.
-* Secure storage and management of user information.
-* Appropriate emergency-service integration.
-
-## 👩‍💻 Author
-
-**Ishika Sharma**
-
-Computer Science Engineering | AI & ML
-
----
-
-*Built as a web development project focused on public safety and accessible user experiences.*
+Demo build: accounts and reports live only in the browser's localStorage.
